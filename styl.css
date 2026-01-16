@@ -1,0 +1,69 @@
+*
+{
+    text-align: center;
+    font-family: Helvetica;
+}
+
+main
+{
+    display:flex;
+}
+header,nav,footer
+{
+    color:white;
+    padding:2px;
+}
+
+header,footer
+{
+    background-color: DarkGreen;
+}
+
+nav
+{
+    background-color:forestgreen;
+    display: flex;
+}
+
+section
+{
+    background-color:Lightgreen;
+    width: 33.3%;
+    height:550px;
+    padding-top:10px;
+    overflow: auto;
+}
+
+h2
+{
+    width: 33.3%;
+    display: inline-block;
+}
+
+tr,td,th
+{
+    border:solid 1px DarkGreen;
+}
+
+table
+{
+    width: 90%;
+    border-collapse:collapse;
+}
+
+.srodkowa img
+{
+    width:95%;
+    border-radius:8px;
+}
+
+.lewa td:hover
+{
+    background-color: forestgreen;
+}
+
+.srodkowa img /* dodatkowo zmniejszenie zdjecia :) */
+{
+    width:95% ;
+    height:217px;
+}
